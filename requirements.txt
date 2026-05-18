@@ -1,0 +1,23 @@
+# Vendored dependencies for the addon. Reproduce the lib/ folder with:
+#   pip install --target=lib --no-binary=:all: --no-deps -r requirements.txt
+#
+# Pinning google-auth < 2.20 because newer versions unconditionally import the
+# `cryptography` library, which is a platform-specific binary. The older line
+# keeps a pure-Python RSA fallback (via the `rsa` package), so the addon stays
+# cross-platform without bundling per-OS wheels.
+
+gspread==6.2.1
+google-auth==2.19.1
+google-auth-oauthlib==1.1.0
+requests==2.34.2
+requests-oauthlib==2.0.0
+oauthlib==3.2.2
+rsa==4.9.1
+pyasn1==0.6.3
+pyasn1-modules==0.4.2
+cachetools==7.1.2
+six==1.16.0
+urllib3==2.7.0
+idna==3.15
+charset_normalizer==3.4.7
+certifi==2026.4.22

@@ -1,0 +1,9 @@
+{
+  "package": "sheets_for_languages",
+  "name": "Google Sheets For Languages",
+  "min_point_version": 55,
+  "max_point_version": 0,
+  "conflicts": [],
+  "homepage": "https://github.com/YOUR_USERNAME/anki-sheets-for-languages",
+  "author": "Gregory Kuzovnikov"
+}

@@ -1,0 +1,12 @@
+{
+  "spreadsheet_url": "",
+  "service_account_json": {},
+  "deck_name": "",
+  "note_type": "Sheets For Languages",
+  "field_word": "Front",
+  "field_trans": "Back",
+  "field_example": "Example",
+  "back_delay_days": 10,
+  "tab_prefix": "anki_",
+  "enable_greek_verb_format": false
+}

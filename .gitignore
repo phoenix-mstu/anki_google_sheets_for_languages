@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+meta.json
+*.ankiaddon
+.DS_Store
+
+# Google Cloud service-account keys — NEVER commit these.
+# Google generates them as <project>-<keyid>.json by default.
+service_account*.json
+*-[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].json
+secrets/
+*.key
