@@ -1,6 +1,6 @@
 {
   "package": "sheets_for_languages",
-  "name": "Google Sheets For Languages",
+  "name": "Google Sheets For Languages — Two-Way Sync",
   "min_point_version": 55,
   "max_point_version": 0,
   "conflicts": [],
