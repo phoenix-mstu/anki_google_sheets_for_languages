@@ -9,7 +9,7 @@ from __future__ import annotations
 
 
 DEFAULT_NOTE_TYPE_NAME = "Sheets For Languages"
-DEFAULT_FIELDS = ["Front", "Back", "Example", "Pronunciation", "Source", "Language", "Grammar Nature", "Theme", "Status", "Notes"]
+DEFAULT_FIELDS = ["Front", "Back", "Example", "Pronunciation", "Source", "Language", "Grammar Nature", "Theme", "Status", "Notes", "CEFR"]
 
 DEFAULT_TEMPLATES = [
     {
@@ -33,6 +33,7 @@ DEFAULT_TEMPLATES = [
             "<hr id=answer>\n"
             "{{Front}}<br><br>\n"
             "{{Example}}"
+            "{{Notes}}"
         ),
     },
 ]
